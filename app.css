@@ -1,0 +1,16 @@
+.topbar {
+  display: flex;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+  background: #0d47a1;
+}
+
+.topbar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.topbar a.active {
+  text-decoration: underline;
+}
